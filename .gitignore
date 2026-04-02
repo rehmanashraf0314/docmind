@@ -1,0 +1,19 @@
+# Python
+gemni_env/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# FAISS indexes and uploaded files
+uploads_pdf/
+*.faiss
+*.pkl
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# DB
+*.db
+*.sqlite
